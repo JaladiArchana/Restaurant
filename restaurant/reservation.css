@@ -1,0 +1,82 @@
+.head{
+    float: left;
+    width: 100%;
+    background-color: #212121;
+    color: #fff;
+    text-align: center;
+}
+.nav-div{
+    float: left;
+    width: 100%;
+    background-color:#A5A5A5 ;
+    
+}
+.list a{
+    text-decoration: none;
+    color: #000;
+}
+.list li{
+    display: inline;
+    text-transform: uppercase;
+    padding: 0em 4em 0em 4em;
+    font-family: sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: black;
+    
+}
+.reserve{
+float: left;
+width: 100%;
+color:black;
+text-align: center;
+text-decoration: underline;
+font-family:sans-serif;
+}
+.reservation-form {
+    max-width: 400px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    background-color: #212121;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #6c6969;
+}
+.footer{
+    float: left;
+    width: 100%;
+    text-align: center;
+    background-color: #212121;
+    color:#fff;
+    margin-top: 4%;
+
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<head>
+    <title>Restaurant</title>
+    <link rel="stylesheet" href="./reservation.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400..700&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Permanent+Marker&family=Playwrite+IN:wght@100..400&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Edu+AU+VIC+WA+NT+Hand:wght@400..700&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Permanent+Marker&family=Playwrite+IN:wght@100..400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="head">
+       <h1>Jaladi's Restaurant</h1>
+    </div>
+    <div class="nav-div">
+        <ul class="list">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./menu.html">Menu</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            
+        </ul>
+    </div>
+    <div style="clear: both;"></div>
+    <div class="reserve">
+       <h1>Reserve a Table</h1>
+    </div>
+    <div style="clear: both;"></div>
+    <div class="reservation-form">
+        <form action="#" method="post">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required>
+
+            <label for="time">Time</label>
+            <input type="time" id="time" name="time" required>
+
+            <label for="guests">Number of Guests</label>
+            <input type="number" id="guests" name="guests" min="1" required>
+
+            <button type="submit">Reserve Now</button>
+        </form>
+    </div>
+    <div class="footer">
+        <p>© Copyright. All rights reserved | Designed by Archana Jaladi</p>
+
+    </div>
+    
+</body>
+</html>

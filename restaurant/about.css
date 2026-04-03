@@ -1,0 +1,153 @@
+body{
+    background-color:blanchedalmond ;
+}
+.head{
+    float: left;
+    width: 100%;
+    background-color: #212121;
+    color: #fff;
+    text-align: center;
+}
+.nav-div{
+    float: left;
+    width: 100%;
+    background-color:#A5A5A5 ;
+    
+}
+.list a{
+    text-decoration: none;
+    color: #000;
+}
+.list li{
+    display: inline;
+    text-transform: uppercase;
+    padding: 0em 4em 0em 4em;
+    font-family: sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: black;
+    
+}
+.book{
+    width: 10%;
+    font-weight: 600;
+    background-color: #696565;
+    padding: 0.4% 0% 0.4% 0%;
+    margin: 0% 0% 0% 38%;
+}
+.about-us{
+    width: 100%;
+}
+.about-us img{
+    float: left;
+    width:22%;
+    margin: 1% 0% 0% 2%;
+}
+.about-us h2{
+    margin: 3% 0% 0% 8%;
+    font-family: "Teko", serif;
+    text-decoration:underline;
+}
+.about-us p{
+    font-family: "Caveat", serif;
+    font-size:2.3em;
+    font-weight:normal 800px;
+    margin:2% 0% 0% 5%;
+}
+.our-mission{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.our-mission h2{
+    width: 100%;
+    float: right;
+    margin:2% 0% 0% 80%;
+    font-family: "Teko", serif;
+    text-decoration:underline;
+
+}
+.our-mission img{
+    width: 25%;
+    margin:1% 4% 2% 0%;
+}
+.our-mission p{
+    float: left;
+    font-family: "Caveat", serif;
+    font-size:2.3em;
+    width:70%;
+    margin: 1% 0% 0% 0%;
+}
+.chef{
+    width: 100%;
+}
+.chef img{
+    float: left;
+    width:25%;
+    margin: 1% 0% 0% 2%;
+}
+.chef h2{
+    margin: 3% 0% 0% 8%;
+    font-family: "Teko", serif;
+    text-decoration:underline;
+}
+.chef p{
+    font-family: "Caveat", serif;
+    font-size:2.3em;
+    font-weight:normal 800px;
+    margin:2% 0% 0% 5%;
+}
+.experience{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.experience h2{
+    width: 100%;
+    float: right;
+    margin:1% 0% 0% 80%;
+    font-family: "Teko", serif;
+    text-decoration:underline;
+
+}
+.experience img{
+    width: 25%;
+    margin:1% 4% 2% 0%;
+}
+.experience p{
+    float: left;
+    font-family: "Caveat", serif;
+    font-size:2.3em;
+    width:70%;
+    margin: 0% 0% 0% 0%;
+}
+.join-us{
+    width: 100%;
+}
+.join-us img{
+    float: left;
+    width:25%;
+    margin: 1% 0% 0% 2%;
+}
+.join-us h2{
+    margin: 3% 0% 0% 8%;
+    font-family: "Teko", serif;
+    text-decoration:underline;
+}
+.join-us p{
+    font-family: "Caveat", serif;
+    font-size:2.3em;
+    font-weight:normal 800px;
+    margin:2% 0% 0% 5%;
+}
+.footer{
+    float: left;
+    width: 100%;
+    text-align: center;
+    background-color: #212121;
+    color:#fff;
+    margin-top: 1%;
+
+}

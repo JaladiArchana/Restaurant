@@ -1,0 +1,62 @@
+.head{
+    float: left;
+    width: 100%;
+    background-color: #212121;
+    color: #fff;
+    text-align: center;
+}
+.nav-div{
+    float: left;
+    width: 100%;
+    background-color:#A5A5A5 ;
+    
+}
+.list a{
+    text-decoration: none;
+    color: #000;
+}
+.list li{
+    display: inline;
+    text-transform: uppercase;
+    padding: 0em 4em 0em 4em;
+    font-family: sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: black;
+    
+}
+.book{
+    width: 10%;
+    font-weight: 600;
+    background-color: #696565;
+    padding: 0.4% 0% 0.4% 0%;
+    margin: 0% 0% 0% 38%;
+}
+.hero-section{
+    float: left;
+    height: 550px;
+    width: 100%;
+    padding: 3em 0em 3em 0em;
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)),url('./images/home.avif');    
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    color: white;
+    text-align: center;
+}
+.hero-section h2{
+    margin:15% 0% 0% 0%;
+    font-family: "Playwrite IN", serif;
+    font-size:xx-large;
+}
+.hero-section p{
+    font-family: "Playwrite IN", serif;
+    font-weight: 10px;
+}
+.footer{
+    float: left;
+    width: 100%;
+    text-align: center;
+    background-color: #212121;
+    color:#fff;
+
+}
